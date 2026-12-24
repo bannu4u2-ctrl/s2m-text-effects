@@ -8,7 +8,7 @@ Ideas, faults and new styles are welcome.
 
 1. Make a branch.
 2. Keep the rules below.
-3. Run `python tests/test_tools.py` and `python tests/check_clean.py`. If you touched a style, also run `python tests/test_styles.py NAME` and look at the pictures.
+3. Run `python tests/test_tools.py` and `python tests/check_clean.py`. If you touched a style, also run `python tests/test_styles.py NAME` and look at the pictures. *Test on new computers* under *Actions* does the same on fresh Windows, macOS and Linux computers.
 4. Open a pull request and add one picture of the result. No films in the repository.
 
 **Rules**

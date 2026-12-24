@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIMIT, ALL = 1_000_000, 8_000_000                                       # bytes: one file, everything together
 LARGE_OK = {"styles/wave-fabric/engine/vendor/three.core.js"}
 OTHERS = ("styles/wave-fabric/engine/vendor/", "fonts/")                 # work of others: only the size is checked
-KINDS = {".py", ".js", ".html", ".json", ".md", ".txt", ".ttf", ".png", ".jpg", ".cff", ""}
+KINDS = {".py", ".js", ".html", ".json", ".md", ".txt", ".ttf", ".png", ".jpg", ".cff", ".yml", ""}
 LOOK = {
     "a phone number": r"(?<![\d.#])(?:\+?\d{1,3}[ -]?)?[6-9]\d{9}(?!\d)",
     "an e-mail address": r"[\w.+-]+@(?!v?\d)[\w-]+\.[a-z]{2,}",
