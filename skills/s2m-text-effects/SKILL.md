@@ -45,4 +45,4 @@ At the end it checks the pictures and files itself and prints `ready` or `NOT GO
 ## Honest limits
 - `metal-reveal`: exactly three English words, wide pictures only. `christmas-greeting`: English letters, fixed colours.
 - Glow and flashes are light: over a very bright film they are seen less.
-- Tested on Windows 11 with Blender 5.2 and an NVIDIA card.
+- Tested on Windows 11 with Blender 5.2 and an NVIDIA card; small pictures also with Blender 5.3 and on fresh Windows, macOS and Linux computers. If Blender crashes or hangs because of the graphics card, set `S2M_DEVICE=CPU` (slow; not for `contrast-glow` and `white-litho`).

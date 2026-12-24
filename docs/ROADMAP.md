@@ -4,7 +4,7 @@ Nothing here is promised. Ideas and help are welcome.
 
 **Soon**
 - One or two short examples in the readme
-- Tests on macOS, Linux and AMD, Intel and Apple graphics
+- Long clips on macOS and Linux, and tests with real AMD, Intel and Apple graphics
 
 **Making it easier**
 - A window with preview instead of commands

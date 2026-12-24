@@ -25,7 +25,7 @@ jobs:
     if: inputs.without_blender
     name: Install, ${{ matrix.os }}, Python ${{ matrix.python }}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 20
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:
@@ -61,7 +61,7 @@ jobs:
       - name: A real clip, with Telugu
         if: "!cancelled()"
         run: |
-          python s2m.py make --style wave-fabric --text "HELLO|నమస్తే" --colors "#0fd96c|orange" --seconds 5 --draft --out out/clip 2>&1 | tee clip.txt || bad=1
+          python s2m.py make --style wave-fabric --text "HELLO|నమస్తే" --colors "#0fd96c|orange" --seconds 5 --size 320x240 --out out/clip 2>&1 | tee clip.txt || bad=1
           tail -15 clip.txt >> log.txt
           exit ${bad:-0}
       - name: Join the results
@@ -88,6 +88,8 @@ jobs:
         os: ${{ fromJSON(inputs.systems) }}
         blender: ${{ fromJSON(inputs.blender) }}
         styles: ["contrast-glow white-litho", "metal-spin metal-reveal", "fur", "christmas-greeting"]
+        exclude:
+          - { os: windows-latest, styles: "contrast-glow white-litho" }      # these two need a graphics card, and the Windows computers here have none
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7

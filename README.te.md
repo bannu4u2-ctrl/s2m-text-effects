@@ -9,7 +9,7 @@
 1. [Python](https://www.python.org/downloads/)
 2. [ffmpeg](https://ffmpeg.org/download.html)
 3. Google Chrome లేదా Microsoft Edge
-4. [Blender](https://www.blender.org/download/) 5.2 (`wave-fabric`, `litho-glow-2d` స్టైల్స్‌కి ఇది అవసరం లేదు)
+4. [Blender](https://www.blender.org/download/) 5.2 లేదా 5.3 (`wave-fabric`, `litho-glow-2d` స్టైల్స్‌కి ఇది అవసరం లేదు)
 
 ఈ ఫోల్డర్‌లో ఈ రెండు కమాండ్లు నడపండి. ఏది ఉందో, ఏది లేదో రెండోది చెబుతుంది.
 

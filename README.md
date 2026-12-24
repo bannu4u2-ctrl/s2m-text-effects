@@ -30,7 +30,7 @@ More about each one, with all settings: [docs/STYLES.md](docs/STYLES.md)
 1. [Python](https://www.python.org/downloads/) 3.9 or newer
 2. [ffmpeg](https://ffmpeg.org/download.html)
 3. Google Chrome or Microsoft Edge
-4. [Blender](https://www.blender.org/download/) 5.2 (not needed for `wave-fabric` and `litho-glow-2d`)
+4. [Blender](https://www.blender.org/download/) 5.2 or 5.3 (not needed for `wave-fabric` and `litho-glow-2d`)
 
 Then download this repository and run, in its folder:
 
@@ -43,7 +43,7 @@ python s2m.py doctor
 
 If Blender stops or hangs because of the graphics card, set `S2M_DEVICE` to `CPU`: then the processor makes the pictures of `metal-spin`, `metal-reveal`, `fur` and `christmas-greeting`. That is much slower, but the card is not needed.
 
-Made and tested on Windows 11. The code also looks for the programs on macOS and Linux, but nobody has tried it there yet.
+Made and tested on Windows 11 with an NVIDIA card. Small pictures of every style were also made on fresh Windows, macOS and Linux computers without a graphics card of their own. `contrast-glow` and `white-litho` are the exception on Windows: they need a graphics card with a working driver there. Not tried yet: long clips on macOS and Linux, and AMD, Intel or Apple graphics.
 
 ### With Claude Code
 

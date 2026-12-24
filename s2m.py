@@ -285,7 +285,7 @@ def doctor(_):
         for l in r.splitlines():
             if l.startswith("VERSION"):
                 v = l.split()[1]
-                line(True, "version", "Blender " + v + ("" if v.startswith("5.") else "  (made and tested with 5.2; other versions may not work)"))
+                line(True, "version", "Blender " + v + ("" if v.startswith(("5.2", "5.3")) else "  (tested with 5.2 and 5.3; other versions may not work)"))
             if l.startswith("device"):
                 line("CPU" not in l, "graphics", l[7:])
     print("\n" + ("Everything is here." if good else "Some parts are missing; styles that do not need them still work."))
