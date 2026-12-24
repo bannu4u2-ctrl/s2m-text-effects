@@ -21,7 +21,7 @@ Needed: the words. Everything else has a good default; ask at most one short que
 - **Style:** if none is named, choose by the mood (`styles` lists what each is good for) and say why in a few words. Mention the time: fur, metal and Christmas take long on a small graphics card.
 - **Size:** the same shape as their film (`--size tall`, `wide`, `square` or WIDTHxHEIGHT). For a word that will only be small in the film, a smaller size renders much faster.
 - **Lines and colours:** `|` starts a new line; colours by line `a|b`, by word `a,b|c`. Use the user's words exactly as written, in their script.
-- **Font:** a file, or the name of an installed font (`--font "Poppins Bold"`).
+- **Font:** a file, or the name of an installed font (`--font "Poppins Bold"`). "no font on this computer has these letters" (mostly Linux): ask the user for a font file of that script, or to install fonts-noto-core.
 - **Length:** for a highlight in an explainer 5 to 6 seconds are enough.
 
 ## 2. Look before you render

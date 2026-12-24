@@ -6,7 +6,7 @@ sys.dont_write_bytecode = True
 sys.path[:0] = [ROOT, os.path.join(ROOT, "core")]
 import cv2
 import numpy as np
-import alpha, clip, place, s2m, tools
+import alpha, clip, letters, place, s2m, tools
 
 W, H, N = 640, 360, 30
 tmp = tempfile.mkdtemp(prefix="s2m test పరీక్ష ")          # a name with a space and another script, on purpose
@@ -33,6 +33,7 @@ ok("colours by line and word", q == [dict(text="HAPPY", lights=["#112233"]), dic
 q = s2m.lines_of("A B|C", "red,lime,blue")
 ok("colours word after word", [l["lights"] for l in q] == [["#ff0000", "#00ff00"], ["#0000ff"]])
 ok("Telugu text", s2m.lines_of("శుభ దీపావళి", "gold")[0]["text"] == "శుభ దీపావళి")
+ok("letters no font has are named", letters.unknown("A\u0379 é", tools.FONT) == ["\u0379"] and letters.unknown("HAPPY 2027!", tools.FONT) == [])
 ok("every style is described", all(os.path.isfile(os.path.normpath(os.path.join(s["folder"], s["engine"]))) for s in s2m.styles().values()), len(s2m.styles()))
 
 # 2. a clip: a disc with a soft edge and a glow around it that moves to the right

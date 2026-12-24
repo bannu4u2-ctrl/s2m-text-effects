@@ -64,6 +64,16 @@ jobs:
           python s2m.py make --style wave-fabric --text "HELLO|నమస్తే" --colors "#0fd96c|orange" --seconds 5 --size 320x240 --out out/clip 2>&1 | tee clip.txt || bad=1
           tail -15 clip.txt >> log.txt
           exit ${bad:-0}
+      - name: Telugu without a font for it, then with one
+        if: "!cancelled() && runner.os == 'Linux'"
+        run: |
+          still() { python s2m.py make --style wave-fabric --text "HELLO|నమస్తే" --colors "#0fd96c|orange" --size 640x360 --test 2 --out out/clip 2>&1 | tee -a log.txt; }
+          if still; then echo "a clip with empty boxes was made" | tee -a log.txt; bad=1; fi
+          grep -q "no font on this computer has these letters" log.txt || bad=1
+          sudo apt-get install -y -qq fonts-noto-core > /dev/null
+          still || bad=1
+          cp out/clip/still_0060.png out/clip/still.png || bad=1
+          exit ${bad:-0}
       - name: Join the results
         if: "!cancelled()"
         run: |

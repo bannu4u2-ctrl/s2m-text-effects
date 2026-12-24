@@ -78,6 +78,7 @@ Useful options:
 | a quick look first | `--test "1.5,4,9"` for single pictures at these seconds, `--draft` for a small, quick clip |
 | a tall film | `--size tall` (also `square`, `portrait`, `4k`, `1280x720`) |
 | your own font | `--font MyFont.ttf` or `--font "Poppins Bold"` |
+| Telugu, Hindi and other scripts | just type them. Windows and macOS have fonts for them. On Linux: `sudo apt install fonts-noto-core`. If no font has a letter, you are told before anything is made |
 | another length | `--seconds 6` |
 | your own music, or silence | `--sound music.mp3` (`--keep-effects` for both), `--sound silent` |
 | a background after all | `--background studio`, `--background "#101820"`, `--background photo.jpg` or `film.mp4`: then `video.mp4` is made as well |

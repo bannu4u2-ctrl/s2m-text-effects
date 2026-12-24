@@ -3,13 +3,14 @@ title.json: size (wide or tall), seconds 10-30 (15 is the timing it was made for
 Without background the people, the tree, the gifts, the words, the snow and the fireworks stay; the village, the road and the sky go. "studio": true gives the whole scene."""
 import hashlib, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "core")); sys.dont_write_bytecode = True
-import engine
+import engine, letters
 
 job = engine.Job(__file__, seconds=(10, 30), default=15); T = job.T
 T["wish"] = [l["text"].upper() for l in T["lines"] if l["text"].strip()]; T["year"] = [r.strip().upper() for r in str(job.set.get("year", "HAPPY NEW YEAR|2027")).split("|") if r.strip()]; T["footer"] = str(job.set.get("footer", ""))
 if not 1 <= len(T["wish"]) <= 2: sys.exit("the wish has one or two lines")
 if not 1 <= len(T["year"]) <= 3: sys.exit("settings year: one to three lines, joined with |")
 if not all(r.isascii() for r in T["wish"] + T["year"]): sys.exit("this style sets English letters and digits only")
+if not letters.simple(T["footer"], job.font): sys.exit("settings footer: this font cannot set these letters one by one; use English letters, or a font that has them")
 def in_rows(rows, most):
     """tall pictures: a long line becomes two, split where both parts are about equally long"""
     while job.H > job.W and len(rows) < most and any(len(r) > 9 and " " in r for r in rows):

@@ -181,6 +181,11 @@ def make(a):
             sys.exit("file not found: " + f)
     for n in ["ffmpeg", "ffprobe"] + [n for n in S["needs"] if n != "gpu"]:
         tools.need(n)
+    if not job.get("picture"):
+        import letters
+        lost = letters.unknown("".join(l["text"] for l in job["lines"]), job["font"] or tools.FONT)
+        if lost:
+            sys.exit("no font on this computer has these letters: %s\nGive a font file that has them, for example --font NotoSansTelugu-ExtraBold.ttf (free: https://fonts.google.com/noto)%s" % (" ".join(lost), "\nor install fonts for all scripts, on Ubuntu and Debian: sudo apt install fonts-noto-core" if sys.platform.startswith("linux") else ""))
     request, old = os.path.join(work, "request.json"), None
     if os.path.exists(request):
         old = json.load(open(request, encoding="utf-8"))

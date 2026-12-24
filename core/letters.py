@@ -11,6 +11,27 @@ def plain(text, font):
     f = ImageFont.truetype(font, 60); missing = bytes(f.getmask("\uffff"))
     return all(bytes(f.getmask(c)) != missing for c in set(text) - {" "})
 
+def simple(text, font):
+    """can this text be set letter by letter with this font alone? Not with joined scripts such as Telugu or Arabic"""
+    f = ImageFont.truetype(font, 60); box = bytes(f.getmask("\uffff"))
+    return all(c == " " or bytes(f.getmask(c)) != box and unicodedata.category(c)[0] != "M" and unicodedata.bidirectional(c) not in ("R", "AL") for c in text)
+
+def unknown(text, font):
+    """the letters of this text that neither the font nor any other font of this computer has; without this check they would become empty boxes"""
+    f = ImageFont.truetype(font, 60); box = bytes(f.getmask("\uffff"))
+    ask = [c for c in dict.fromkeys(text) if unicodedata.category(c)[0] not in "MZ" and unicodedata.category(c) not in ("Cc", "Cf") and bytes(f.getmask(c)) == box]
+    if not ask: return []
+    exe = tools.need("browser")
+    with tools.folder() as tmp:
+        ext = os.path.splitext(font)[1]; shutil.copyfile(font, os.path.join(tmp, "f" + ext)); page = pathlib.Path(tmp, "t.html")
+        page.write_text("""<!doctype html><meta charset=utf-8><style>@font-face{font-family:F;src:url("f%s")}</style><p id=o hidden></p>
+<script>const c=document.createElement("canvas");c.width=c.height=120;const x=c.getContext("2d",{willReadFrequently:true}),pic=s=>{x.clearRect(0,0,120,120);x.font='800 60px F,"Nirmala UI","Segoe UI",sans-serif';x.fillText(s,20,80);return x.getImageData(0,0,120,120).data.join()};
+document.fonts.load("800 60px F").then(()=>{const box=pic("\\u0378");document.getElementById("o").textContent="="+%s.map(n=>+(pic(String.fromCodePoint(n))==box)).join("")+"="})</script>""" % (ext, json.dumps([ord(c) for c in ask])), encoding="utf-8")      # U+0378 is no letter: every font answers with its box
+        dom = subprocess.run([exe, "--headless=new", "--disable-gpu", "--allow-file-access-from-files", f"--user-data-dir={os.path.join(tmp, 'p')}", "--virtual-time-budget=3000", "--dump-dom", page.as_uri()], check=True, capture_output=True, timeout=120).stdout.decode("utf-8", "replace")
+    m = re.search(r">=([01]+)=<", dom)
+    if not m: raise SystemExit("the browser could not look at the letters of: " + text)
+    return [c for c, no in zip(ask, m[1]) if no == "1"]
+
 def draw_plain(text, font):
     """one small mask per letter, with its place: (mask, left, top)"""
     big = 2000; f = ImageFont.truetype(font, big, layout_engine=ImageFont.Layout.BASIC); x, out = 0.0, []       # large, so that no edge is rounded away
