@@ -4,6 +4,7 @@
 |---|---|---|
 | Sora ExtraBold, a font. Copyright 2019 The Sora Project Authors | `fonts/Sora-ExtraBold.ttf` | SIL Open Font License 1.1, see `fonts/Sora-OFL.txt` |
 | three.js, a 3D library for browsers. Copyright three.js authors | `styles/wave-fabric/engine/vendor/` | MIT, see `LICENSE-three.txt` there |
+| The distance calculation of tiny-sdf, about 20 lines, adapted. Copyright 2016-2024 Mapbox, Inc. | `styles/wave-fabric/engine/glyphs.js` | BSD 2-Clause, see `styles/wave-fabric/engine/vendor/LICENSE-tiny-sdf.txt` |
 
 Not in the repository, but used when they are installed on your computer: Blender (GPL), ffmpeg (LGPL/GPL), Python with NumPy, OpenCV and Pillow, Chrome or Edge.
 

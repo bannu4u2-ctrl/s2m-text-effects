@@ -41,7 +41,7 @@ for f in sorted(files):
                 found.append("%s, line %d: %s: %s" % (f, n, what, m[0][:12] + "..."))
 if total > ALL:
     found.append("everything together is %.1f MB; it should stay under %.0f" % (total / 1e6, ALL / 1e6))
-for l in ("LICENSE", "THIRD_PARTY.md", "README.md", "fonts/Sora-OFL.txt", "styles/wave-fabric/engine/vendor/LICENSE-three.txt"):
+for l in ("LICENSE", "THIRD_PARTY.md", "README.md", "fonts/Sora-OFL.txt", "styles/wave-fabric/engine/vendor/LICENSE-three.txt", "styles/wave-fabric/engine/vendor/LICENSE-tiny-sdf.txt"):
     if l not in files:
         found.append("missing: " + l)
 print("%d files, %.1f MB" % (len(files), total / 1e6))

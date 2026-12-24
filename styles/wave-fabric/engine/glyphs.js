@@ -1,4 +1,5 @@
 // Text -> exact mask, distance to the outline, and the places of the sequins. The browser draws the glyphs, so every font, Telugu and Hindi too, keeps its own shape.
+// edt1, edt and sdf are adapted from tiny-sdf, Copyright (c) 2016-2024 Mapbox, Inc., BSD 2-Clause: see vendor/LICENSE-tiny-sdf.txt
 const INF = 1e20;
 function edt1(f, n, d, v, z) {                      // exact distance transform, one line (Felzenszwalb and Huttenlocher)
   let k = 0; v[0] = 0; z[0] = -INF; z[1] = INF;

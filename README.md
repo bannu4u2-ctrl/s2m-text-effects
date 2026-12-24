@@ -4,9 +4,19 @@
 
 You give the words, the colours and the font. You get a clip with a transparent background that you can lay over your own film: in front, small in a corner, or behind a person or a building. Nothing is uploaded, there is no subscription, and every picture is made by code in this repository.
 
-<!-- examples: one or two short clips are added here when the project is published -->
-
 [తెలుగులో చదవండి](README.te.md)
+
+## Christmas: Santa Claus with your own words
+
+Santa waves, gifts fall, your wish glows in coloured blocks, then the New Year comes with fireworks and an own arrangement of Jingle Bells. [Install](#install) first (this style needs Blender), then look at three single pictures:
+
+```
+python s2m.py make --style christmas-greeting --text "MERRY|CHRISTMAS" --set "year=HAPPY NEW YEAR|2027" --set "footer=YOUR NAME" --size 1280x720 --test "4,9,13" --out out/christmas
+```
+
+If you like them, run the same line without `--test "4,9,13"`. `out/christmas/clip.mov` is Santa and the words **without background**, for your own film. Add `--background studio` for the whole scene, a snowy village at night, as `video.mp4`; `--size tall` for phones.
+
+15 seconds take about 1 hour in 1280x720 and 2.5 hours in Full HD on a small laptop card (GTX 1650 Ti); a newer card is several times faster. English letters and digits only.
 
 ## The styles
 
@@ -43,7 +53,16 @@ python s2m.py doctor
 
 If Blender stops or hangs because of the graphics card, set `S2M_DEVICE` to `CPU`: then the processor makes the pictures of `metal-spin`, `metal-reveal`, `fur` and `christmas-greeting`. That is much slower, but the card is not needed.
 
-Made and tested on Windows 11 with an NVIDIA card. Small pictures of every style were also made on fresh Windows, macOS and Linux computers without a graphics card of their own. `contrast-glow` and `white-litho` are the exception on Windows: they need a graphics card with a working driver there. Not tried yet: long clips on macOS and Linux, and AMD, Intel or Apple graphics.
+### What was tested
+
+| Computer | Blender | Result |
+|---|---|---|
+| Windows 11, NVIDIA GTX 1650 Ti | 5.2 | all 8 styles, complete clips; `wave-fabric` and `litho-glow-2d` in Full HD, the others in small sizes |
+| fresh Windows, no graphics card | 5.2.6, 5.3.1 | 6 of 8 styles, single pictures; `contrast-glow` and `white-litho` need a graphics card there |
+| fresh macOS, no graphics card of its own | 5.2.6 | all 8 styles, single pictures |
+| fresh Linux, no graphics card | 5.2.6, 5.3.1 | all 8 styles, single pictures |
+
+Not tried yet: long clips on macOS and Linux, and AMD, Intel or Apple graphics.
 
 ### With Claude Code
 
@@ -117,6 +136,6 @@ How it is built: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · add your own st
 
 ## Licence
 
-Code: [MIT](LICENSE). Your clips belong to you. The font Sora and the library three.js have their own free licences: [THIRD_PARTY.md](THIRD_PARTY.md).
+Code: [MIT](LICENSE). Your clips belong to you. The font Sora, the library three.js and a small part of tiny-sdf have their own free licences: [THIRD_PARTY.md](THIRD_PARTY.md).
 
 Made by NIHAN VISUAL CREATIONS.
