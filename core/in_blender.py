@@ -1,11 +1,12 @@
 """Small helpers that run inside Blender: the graphics card, and clean pictures without background."""
+import os
 import bpy
 
 
 def use_gpu(scene):
-    """the best graphics card way this computer has; without one the processor does it (slow, but it works)"""
+    """the best graphics card way this computer has; without one, or with S2M_DEVICE=CPU, the processor does it (slow, but it works)"""
     pr = bpy.context.preferences.addons["cycles"].preferences
-    for kind in ("OPTIX", "CUDA", "HIP", "METAL", "ONEAPI"):
+    for kind in () if os.environ.get("S2M_DEVICE", "").upper() == "CPU" else ("OPTIX", "CUDA", "HIP", "METAL", "ONEAPI"):
         try:
             pr.compute_device_type = kind
             pr.get_devices()
@@ -18,7 +19,7 @@ def use_gpu(scene):
             print("device", kind, [d.name for d in pr.devices if d.use], flush=True)
             return True
     scene.cycles.device = "CPU"
-    print("device CPU: no usable graphics card, this will take long", flush=True)
+    print("device CPU: the processor makes the pictures, this will take long", flush=True)
     return False
 
 

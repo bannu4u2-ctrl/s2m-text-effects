@@ -81,7 +81,7 @@ jobs:
   with-blender:
     name: ${{ matrix.styles }}, ${{ matrix.os }}, Blender ${{ matrix.blender }}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 45
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
@@ -114,6 +114,9 @@ jobs:
       - name: doctor
         run: python s2m.py doctor 2>&1 | tee -a log.txt
       - name: Pictures
+        timeout-minutes: 20
+        env:
+          S2M_DEVICE: ${{ startsWith(matrix.os, 'macos') && 'CPU' || '' }}   # Blender hangs on the imitated graphics card of these Macs
         run: python tests/test_styles.py ${{ matrix.styles }} 2>&1 | tee -a log.txt
       - name: Join the results
         if: always()

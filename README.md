@@ -41,6 +41,8 @@ python s2m.py doctor
 
 `doctor` tells you what was found and what is missing. It finds the programs by itself; if yours lie somewhere else, give their place in `S2M_BLENDER`, `S2M_FFMPEG` or `S2M_BROWSER`.
 
+If Blender stops or hangs because of the graphics card, set `S2M_DEVICE` to `CPU`: then the processor makes the pictures of `metal-spin`, `metal-reveal`, `fur` and `christmas-greeting`. That is much slower, but the card is not needed.
+
 Made and tested on Windows 11. The code also looks for the programs on macOS and Linux, but nobody has tried it there yet.
 
 ### With Claude Code
