@@ -6,6 +6,14 @@ You give the words, the colours and the font. You get a clip with a transparent 
 
 [తెలుగులో చదవండి](README.te.md)
 
+![Santa Claus, a snowman and falling gifts in a snowy village; MERRY CHRISTMAS, HAPPY NEW YEAR and 2027 in coloured blocks](examples/christmas-greeting.jpg)
+
+*`christmas-greeting` with `--background studio`. Below: two more of the eight styles.*
+
+| ![HAPPY NEW YEAR 2027 in green and orange sequin cloth](examples/wave-fabric.jpg) | ![MERRY CHRISTMAS in coloured fur](examples/fur.jpg) |
+|---|---|
+| `wave-fabric` | `fur`, from our own Christmas film |
+
 ## Christmas: Santa Claus with your own words
 
 Santa waves, gifts fall, your wish glows in coloured blocks, then the New Year comes with fireworks and an own arrangement of Jingle Bells. [Install](#install) first (this style needs Blender), then look at three single pictures:
