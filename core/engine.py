@@ -54,6 +54,7 @@ class Job:
         s.test = [int(v) for v in a.test.split(",")] if a.test else None
         s.frames = round(s.T["seconds"] * FPS)
         s.title = s.save("title.json", s.T)
+        s.crashed = False
 
     @property
     def todo(s):
@@ -86,6 +87,7 @@ class Job:
         p = subprocess.Popen(cmd, cwd=s.out, env=s.env(env), stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace", creationflags=tools.HID)
         for line in p.stdout:
             log.write(line)
+            s.crashed |= "EXCEPTION_" in line or "Segmentation fault" in line
             if line.startswith(show) or "Error" in line and "HIP" not in line:
                 print(line.rstrip(), flush=True)
         log.close()
@@ -104,7 +106,9 @@ class Job:
             if len(s.missing()) == len(left) and go:
                 break
         if s.missing():
-            sys.exit("%d pictures could not be made; see %s" % (len(s.missing()), os.path.join(s.out, "blender.log")))
+            log = os.path.join(s.out, "blender.log")
+            why = "\nBlender itself crashed. Most often the driver of the graphics card is missing or old: install the newest one from its maker and try again." if s.crashed else ""
+            sys.exit("%d pictures could not be made%s%s" % (len(s.missing()), "; see " + log if os.path.exists(log) else "", why))
 
     def finish(s, one, workers=4):
         """one(n) writes the finished picture n into WORK/done"""

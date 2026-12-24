@@ -40,3 +40,5 @@ def no_background(scene):
     t.links.new(join.outputs[0], out.inputs[0])
     scene.compositing_node_group = t
     r.use_compositing = True
+    if scene.cycles.device == "CPU":
+        r.compositor_device = "CPU"                                  # without a graphics card this step must not look for one either: Blender would crash

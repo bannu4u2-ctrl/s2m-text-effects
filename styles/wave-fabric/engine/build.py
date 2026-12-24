@@ -57,8 +57,8 @@ class Page(BaseHTTPRequestHandler):
 def browser(left):
     Page.take = t = Take(left); s = ThreadingHTTPServer(("127.0.0.1", 0), Page); threading.Thread(target=s.serve_forever, daemon=True).start();
     with tools.folder(job.out) as prof:
-        flags = ["--use-angle=d3d11"] if sys.platform == "win32" else []
-        p = subprocess.Popen([tools.need("browser"), "--headless=new", *flags, "--ignore-gpu-blocklist", "--no-first-run", "--no-default-browser-check", "--disable-extensions", "--disable-sync", "--disable-background-timer-throttling", "--disable-renderer-backgrounding", "--mute-audio", "--window-size=640,480", "--user-data-dir=" + prof, "http://127.0.0.1:%d/film.html" % s.server_port], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=tools.HID)
+        flags = ["--use-angle=d3d11"] if sys.platform == "win32" else []       # swiftshader: without a graphics card the processor draws (slow); the page is our own
+        p = subprocess.Popen([tools.need("browser"), "--headless=new", *flags, "--ignore-gpu-blocklist", "--enable-unsafe-swiftshader", "--no-first-run", "--no-default-browser-check", "--disable-extensions", "--disable-sync", "--disable-background-timer-throttling", "--disable-renderer-backgrounding", "--mute-audio", "--window-size=640,480", "--user-data-dir=" + prof, "http://127.0.0.1:%d/film.html" % s.server_port], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=tools.HID)
         while not t.done.wait(1):
             if p.poll() is not None or time.time() - t.seen > 180: t.end("the browser stopped")
         t.pool.shutdown(); p.terminate(); p.wait(); s.shutdown()
