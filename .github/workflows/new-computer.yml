@@ -59,7 +59,7 @@ jobs:
         if: "!cancelled()"
         run: python tests/test_styles.py wave-fabric litho-glow-2d 2>&1 | tee -a log.txt
       - name: A real clip, with Telugu
-        if: "!cancelled()"
+        if: "!cancelled() && runner.os != 'Linux'"      # it worked there too, but without a graphics card it takes 20 minutes
         run: |
           python s2m.py make --style wave-fabric --text "HELLO|నమస్తే" --colors "#0fd96c|orange" --seconds 5 --size 320x240 --out out/clip 2>&1 | tee clip.txt || bad=1
           tail -15 clip.txt >> log.txt
