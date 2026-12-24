@@ -1,0 +1,29 @@
+{
+  "name": "Metal Reveal",
+  "what": "Brushed metal blocks with four side colours. The letters of the first word come one by one right up to the eye in slow motion and fly back with a turn; the second word comes as a whole, the third half way.",
+  "good_for": "a strong opening for a name of three words",
+  "engine": "engine/build.py",
+  "needs": [
+    "blender",
+    "gpu"
+  ],
+  "languages": "English",
+  "text": "MAKE|BOLD|TITLES",
+  "colors": "#e6e9ef|#e0040c|#0830e8",
+  "seconds": 0,
+  "limits": "exactly three words, wide pictures only; the length follows the first word (5 letters = 12 seconds)",
+  "studio": "a white studio",
+  "time": {
+    "start": 88,
+    "picture": 10
+  },
+  "settings": [
+    {
+      "key": "samples",
+      "what": "more = cleaner and slower",
+      "default": 24,
+      "min": 4,
+      "max": 256
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "s2m-text-effects",
+  "displayName": "S2M Text Effects",
+  "version": "1.0.0",
+  "description": "3D words for videos without background: sequin cloth, glowing cubes, turning metal blocks, fur and more, with your own text, colours and font, and a tool that lays them into your film, in front of or behind an object.",
+  "author": { "name": "NIHAN VISUAL CREATIONS" },
+  "license": "MIT",
+  "keywords": ["video", "text effects", "titles", "blender", "transparent", "3d", "telugu"]
+}

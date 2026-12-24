@@ -1,0 +1,274 @@
+{
+  "name": "Wave Fabric",
+  "what": "Letters of black cloth covered with thousands of shiny sequins; layered wind waves run through them.",
+  "good_for": "festive titles, names, brand words, party and fashion reels",
+  "engine": "engine/build.py",
+  "needs": [
+    "browser"
+  ],
+  "languages": "any",
+  "text": "HAPPY|NEW YEAR",
+  "colors": "#0fd96c|#ff8a0a",
+  "seconds": 10,
+  "seconds_range": [
+    5,
+    30
+  ],
+  "speed": true,
+  "studio": "a plain dark room",
+  "time": {
+    "start": 5,
+    "picture": 0.35
+  },
+  "settings": [
+    {
+      "key": "wave.amplitude",
+      "what": "Wave height",
+      "default": 1,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "key": "wave.frequency",
+      "what": "Wave count",
+      "default": 1,
+      "min": 0.3,
+      "max": 3
+    },
+    {
+      "key": "wave.direction",
+      "what": "Wind direction",
+      "default": 10,
+      "min": -180,
+      "max": 180
+    },
+    {
+      "key": "wave.ripple",
+      "what": "Small ripples",
+      "default": 1,
+      "min": 0,
+      "max": 4
+    },
+    {
+      "key": "wave.complexity",
+      "what": "Natural wind",
+      "default": 1,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "key": "colour.mode",
+      "what": "Colours",
+      "default": "word",
+      "options": [
+        "word",
+        "flow"
+      ]
+    },
+    {
+      "key": "colour.shades",
+      "what": "Shades of the colour",
+      "default": 1,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "key": "colour.speed",
+      "what": "Colour speed",
+      "default": 1,
+      "min": 0,
+      "max": 4
+    },
+    {
+      "key": "colour.direction",
+      "what": "Colour direction",
+      "default": 70,
+      "min": 0,
+      "max": 360
+    },
+    {
+      "key": "colour.spread",
+      "what": "Colour spread",
+      "default": 0.55,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "key": "colour.highlight",
+      "what": "White sparkle",
+      "default": 1,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "key": "text.small",
+      "what": "Small lines below, without effect (lines joined with \\n)",
+      "default": ""
+    },
+    {
+      "key": "text.colour1",
+      "what": "First small line",
+      "default": "#f3efe6"
+    },
+    {
+      "key": "text.colour2",
+      "what": "Next small lines",
+      "default": "#ffb02e"
+    },
+    {
+      "key": "text.smallsize",
+      "what": "Small line size",
+      "default": 1,
+      "min": 0.5,
+      "max": 2
+    },
+    {
+      "key": "text.size",
+      "what": "Letter size",
+      "default": 1,
+      "min": 0.3,
+      "max": 1
+    },
+    {
+      "key": "text.spacing",
+      "what": "Letter spacing",
+      "default": 0.01,
+      "min": -0.04,
+      "max": 0.3
+    },
+    {
+      "key": "text.gap",
+      "what": "Line gap",
+      "default": 0.26,
+      "min": 0.02,
+      "max": 0.8
+    },
+    {
+      "key": "text.bold",
+      "what": "Bolder",
+      "default": 0,
+      "min": 0,
+      "max": 0.08
+    },
+    {
+      "key": "text.align",
+      "what": "Alignment",
+      "default": "fill",
+      "options": [
+        "fill",
+        "left",
+        "center",
+        "right"
+      ]
+    },
+    {
+      "key": "text.breaks",
+      "what": "Break long lines by itself",
+      "default": true
+    },
+    {
+      "key": "fabric.shape",
+      "what": "Sequin shape",
+      "default": "square",
+      "options": [
+        "square",
+        "circle",
+        "long"
+      ]
+    },
+    {
+      "key": "fabric.density",
+      "what": "How many sequins",
+      "default": 4.7,
+      "min": 2,
+      "max": 10
+    },
+    {
+      "key": "fabric.size",
+      "what": "Sequin size",
+      "default": 0.86,
+      "min": 0.4,
+      "max": 1.05
+    },
+    {
+      "key": "fabric.curve",
+      "what": "Sequin bend",
+      "default": 1,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "key": "fabric.depth",
+      "what": "Fold depth",
+      "default": 1,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "key": "fabric.shift",
+      "what": "Brick rows",
+      "default": false
+    },
+    {
+      "key": "light.exposure",
+      "what": "Overall light",
+      "default": 1,
+      "min": 0.3,
+      "max": 2
+    },
+    {
+      "key": "light.coverage",
+      "what": "Lit area",
+      "default": 1.4,
+      "min": 0.5,
+      "max": 2.5
+    },
+    {
+      "key": "light.strength",
+      "what": "Reflection strength",
+      "default": 1,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "key": "light.roughness",
+      "what": "Roughness",
+      "default": 0.22,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "key": "light.ambient",
+      "what": "Room light",
+      "default": 1.5,
+      "min": 0,
+      "max": 4
+    },
+    {
+      "key": "light.shadow",
+      "what": "Shadow",
+      "default": 1,
+      "min": 0,
+      "max": 1.3
+    },
+    {
+      "key": "scene.glow",
+      "what": "Soft light",
+      "default": 0.5,
+      "min": 0,
+      "max": 1.5
+    },
+    {
+      "key": "scene.seam",
+      "what": "Edge seam",
+      "default": 0.8,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "key": "scene.background",
+      "what": "Room colour, only with --background studio",
+      "default": "#050507"
+    }
+  ]
+}

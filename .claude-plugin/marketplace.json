@@ -1,0 +1,11 @@
+{
+  "name": "s2m",
+  "owner": { "name": "NIHAN VISUAL CREATIONS" },
+  "plugins": [
+    {
+      "name": "s2m-text-effects",
+      "source": "./",
+      "description": "3D words for videos without background, with your own text, colours and font."
+    }
+  ]
+}

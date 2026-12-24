@@ -1,0 +1,23 @@
+# made by the programs
+out/
+work/
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.webm
+*.wav
+*.blend
+*.blend1
+*.npz
+*.log
+# one or two examples may be added by name when publishing
+!examples/**
+# private things that never belong here
+.env*
+*.key
+*.pem
+*codes*
+.venv/
+.DS_Store
+Thumbs.db

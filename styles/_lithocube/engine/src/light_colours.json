@@ -1,0 +1,4 @@
+{
+  "_help": "light = colour of the glow, bolt = colour of the lightning lines. area = part of the word, 0..1. Words or keys not listed keep the warm light.",
+  "line2": { "bolt": "#ffffff" }
+}

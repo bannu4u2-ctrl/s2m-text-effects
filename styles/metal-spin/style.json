@@ -1,0 +1,33 @@
+{
+  "name": "Metal Spin",
+  "what": "Letters of shiny metal blocks that turn in their own place and change between six colours, with star flashes. The first line comes letter by letter right up to the eye, the other lines as whole words; a last line of digits is a phone number that stands at the side.",
+  "good_for": "brand intros, names with a phone number",
+  "engine": "engine/build.py",
+  "needs": [
+    "blender",
+    "gpu"
+  ],
+  "languages": "any",
+  "text": "YOUR|BRAND",
+  "colors": "#ffbe2e|#4a48f2",
+  "seconds": 12,
+  "seconds_range": [
+    5,
+    30
+  ],
+  "speed": true,
+  "studio": "a white studio",
+  "time": {
+    "start": 20,
+    "picture": 8.8
+  },
+  "settings": [
+    {
+      "key": "samples",
+      "what": "more = cleaner and slower",
+      "default": 12,
+      "min": 4,
+      "max": 256
+    }
+  ]
+}

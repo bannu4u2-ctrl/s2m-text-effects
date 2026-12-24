@@ -1,0 +1,47 @@
+{
+  "name": "Contrast Glow",
+  "what": "Letters built of small cubes in a deep colour with near-white light glowing inside: fireflies in the first row, lightning in the second, water ripples in the third. The colours are deepened by themselves until the light can be seen.",
+  "good_for": "titles over photos and films, topics in explainer videos",
+  "engine": "../_lithocube/engine/build.py",
+  "look": "contrast",
+  "needs": [
+    "blender"
+  ],
+  "languages": "any",
+  "text": "DESIGN|IDEAS",
+  "colors": "#1466ff|#ff1a14",
+  "seconds": 10,
+  "seconds_range": [
+    5,
+    30
+  ],
+  "speed": true,
+  "photo": true,
+  "time": {
+    "start": 20,
+    "picture": 2.6
+  },
+  "settings": [
+    {
+      "key": "glow",
+      "what": "strength of the light inside the cubes",
+      "default": 1,
+      "min": 0.3,
+      "max": 2
+    },
+    {
+      "key": "room",
+      "what": "photo only: how dark the photo becomes",
+      "default": 0.55,
+      "min": 0.2,
+      "max": 1
+    },
+    {
+      "key": "spill",
+      "what": "photo only: how much light falls on the photo",
+      "default": 1.2,
+      "min": 0,
+      "max": 3
+    }
+  ]
+}

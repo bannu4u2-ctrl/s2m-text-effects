@@ -1,0 +1,52 @@
+{
+  "name": "Christmas Greeting",
+  "what": "Santa waves, a snowman, a lit tree, gifts and sweets really fall, the wish in glowing blocks, the New Year in metal blocks, fireworks, an own arrangement of Jingle Bells and a name line.",
+  "good_for": "Christmas and New Year greetings of a shop, firm or family",
+  "engine": "engine/build.py",
+  "needs": [
+    "blender",
+    "gpu"
+  ],
+  "languages": "English",
+  "text": "MERRY|CHRISTMAS",
+  "colors": "#ffffff",
+  "seconds": 15,
+  "seconds_range": [
+    10,
+    30
+  ],
+  "limits": "the colours are fixed; the tree reaches the right edge, so lay the clip over the whole width of a film",
+  "studio": "a snowy village at night",
+  "time": {
+    "start": 90,
+    "picture": 19
+  },
+  "settings": [
+    {
+      "key": "year",
+      "what": "the second title, up to three lines joined with |",
+      "default": "HAPPY NEW YEAR|2027"
+    },
+    {
+      "key": "footer",
+      "what": "the name line at the end",
+      "default": ""
+    },
+    {
+      "key": "snow",
+      "what": "falling snow",
+      "default": true,
+      "options": [
+        true,
+        false
+      ]
+    },
+    {
+      "key": "samples",
+      "what": "more = cleaner and slower",
+      "default": 14,
+      "min": 4,
+      "max": 256
+    }
+  ]
+}

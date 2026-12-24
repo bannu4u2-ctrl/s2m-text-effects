@@ -1,0 +1,64 @@
+{
+  "name": "Fur",
+  "what": "Thick letters covered with real hair. They pop up with a spring, the fur swings and settles and bends when the wind passes.",
+  "good_for": "children, toys, pets, festivals, playful words",
+  "engine": "engine/build.py",
+  "needs": [
+    "blender",
+    "gpu"
+  ],
+  "languages": "any (short words read best)",
+  "text": "SOFT|WORDS",
+  "colors": "#ff5a2e|#1d86e2",
+  "seconds": 8,
+  "seconds_range": [
+    5,
+    20
+  ],
+  "studio": "a coloured wall",
+  "time": {
+    "start": 45,
+    "picture": 18
+  },
+  "settings": [
+    {
+      "key": "palette",
+      "what": "own = the colours given with --colors; else every letter another colour",
+      "default": "own",
+      "options": [
+        "own",
+        "warm",
+        "cool",
+        "party"
+      ]
+    },
+    {
+      "key": "hair",
+      "what": "length of the hair",
+      "default": 1,
+      "min": 0.4,
+      "max": 1.4
+    },
+    {
+      "key": "tune",
+      "what": "christmas adds small bells",
+      "default": "none",
+      "options": [
+        "none",
+        "christmas"
+      ]
+    },
+    {
+      "key": "wall",
+      "what": "colour of the wall, only with --background studio",
+      "default": "#8f7ad8"
+    },
+    {
+      "key": "samples",
+      "what": "more = cleaner and slower",
+      "default": 18,
+      "min": 4,
+      "max": 256
+    }
+  ]
+}

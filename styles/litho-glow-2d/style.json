@@ -1,0 +1,40 @@
+{
+  "name": "Cube Glow 2D",
+  "what": "Flat lithophane cubes that glow slowly like fireflies, each in its own time. Works for lettering and for any picture (--picture). The clip can be looped.",
+  "good_for": "logos, portraits, idols, long quiet backgrounds; computers without a graphics card",
+  "engine": "engine/build.py",
+  "needs": [
+    "browser"
+  ],
+  "languages": "any",
+  "picture": true,
+  "silent": true,
+  "text": "HELLO",
+  "colors": "#ffb03a",
+  "seconds": 16,
+  "seconds_range": [
+    5,
+    30
+  ],
+  "studio": "a dark room",
+  "time": {
+    "start": 5,
+    "picture": 0.8
+  },
+  "settings": [
+    {
+      "key": "cube",
+      "what": "size of a cube in pixels (0 = by itself)",
+      "default": 0,
+      "min": 0,
+      "max": 80
+    },
+    {
+      "key": "glow",
+      "what": "strength",
+      "default": 1,
+      "min": 0.3,
+      "max": 2
+    }
+  ]
+}

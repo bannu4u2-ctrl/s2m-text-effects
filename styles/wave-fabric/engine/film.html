@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><title>Wave Fabric film</title><canvas id="c"></canvas>
+<script type="module">
+// draws the film picture by picture and hands every picture to build.py; the same engine as the live preview
+const say = (m, k = "log") => fetch("/x/" + k, { method: "POST", body: String(m) }).catch(() => {});
+addEventListener("error", e => say(e.message + " " + (e.filename || "") + ":" + e.lineno, "fail")); addEventListener("unhandledrejection", e => say(e.reason?.stack || e.reason, "fail"));
+const err = console.error; console.error = (...a) => { say(a.join(" ").slice(0, 1500), "fail"); err(...a); };
+const { WaveFabric } = await import("./fabric.js"), { lookOf } = await import("./look.js"), J = await (await fetch("/x/job.json")).json(), [W, H] = J.title.size;
+const f = new FontFace("S2M Own", 'url("/x/font")'); await f.load(); document.fonts.add(f); await document.fonts.ready;
+const e = new WaveFabric(document.getElementById("c")), gl = e.r.getContext(), info = gl.getExtension("WEBGL_debug_renderer_info"); await say("graphics: " + (info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : "?"));
+e.size(W, H, J.ss); e.set(lookOf(J.title, W, H, "S2M Own, Nirmala UI, Segoe UI")); await say(`rows: ${JSON.stringify(e.rows.map(r => r.text))}, ${e.cells.length} sequins, pitch ${e.pitch.toFixed(1)}, stroke ${e.thick.toFixed(1)}`);
+for (const n of J.frames) { const p = e.pixels(n / 30, J.blur); if (gl.isContextLost()) throw new Error("the graphics card dropped the picture"); let ok = false; for (let k = 0; k < 4 && !ok; k++) { try { ok = (await fetch("/x/frame?n=" + n, { method: "POST", body: p })).ok; } catch { await new Promise(r => setTimeout(r, 300)); } } if (!ok) throw new Error("picture not taken"); }
+await say("ok", "done");
+</script>
