@@ -10,15 +10,24 @@
 
 ఇవన్నీ మా సొంత క్లిప్‌ల నుంచి తీసిన ఫొటోలు. పదాలు, రంగులు, ఫాంట్ మీ ఇష్టం.
 
-| ![మెరిసే బట్టలో HAPPY NEW YEAR 2027](examples/wave-fabric.jpg) | ![రంగురంగుల ఫర్‌లో MERRY CHRISTMAS](examples/fur.jpg) |
-|---|---|
-| **`wave-fabric`**<br>వేల మెరుపు బిళ్ళల బట్ట, గాలికి కదులుతుంది | **`fur`**<br>గాలికి ఊగే నిజమైన వెంట్రుకల అక్షరాలు |
-| ![బంగారు, నీలం, నారింజ మెటల్ బ్లాక్స్‌తో మూడు పదాలు](examples/metal-spin.jpg) | ![మెటల్ బ్లాక్స్‌తో పెద్ద N అక్షరం](examples/metal-reveal.jpg) |
-| **`metal-spin`**<br>తిరుగుతూ రంగులు మారే మెటల్ బ్లాక్స్ | **`metal-reveal`**<br>ఒక్కో అక్షరం కంటి దగ్గరికి వచ్చి వెళ్తుంది |
-| ![రంగుల క్యూబ్స్ అక్షరాలు, లోపల తెల్ల వెలుగు](examples/contrast-glow.jpg) | ![తెల్ల క్యూబ్స్ అక్షరాలు, లోపల రంగుల వెలుగు](examples/white-litho.jpg) |
-| **`contrast-glow`**<br>రంగుల క్యూబ్స్, లోపల తెల్ల వెలుగు, మెరుపులు | **`white-litho`**<br>తెల్ల క్యూబ్స్, లోపల రంగుల వెలుగు |
-| ![నారింజ క్యూబ్స్‌లో వెలిగే NIHAN](examples/litho-glow-2d.jpg) | ![నాలుగు క్లిప్‌లు, సగం నలుపు మీద, సగం తెలుపు మీద](examples/without-background.jpg) |
-| **`litho-glow-2d`**<br>మిణుగురుల్లా వెలిగే క్యూబ్స్; ఫొటోలు, లోగోలకి కూడా | **బ్యాక్‌గ్రౌండ్ లేదు:** అవే క్లిప్‌లు నలుపు మీద, తెలుపు మీద |
+<table>
+<tr>
+<td width="50%" valign="top"><img src="examples/wave-fabric.jpg" alt="మెరిసే బట్టలో HAPPY NEW YEAR 2027" width="100%"><br><b><code>wave-fabric</code></b><br>వేల మెరుపు బిళ్ళల బట్ట, గాలికి కదులుతుంది</td>
+<td width="50%" valign="top"><img src="examples/fur.jpg" alt="రంగురంగుల ఫర్‌లో MERRY CHRISTMAS" width="100%"><br><b><code>fur</code></b><br>గాలికి ఊగే నిజమైన వెంట్రుకల అక్షరాలు</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="examples/metal-spin.jpg" alt="బంగారు, నీలం, నారింజ మెటల్ బ్లాక్స్‌తో మూడు పదాలు" width="100%"><br><b><code>metal-spin</code></b><br>తిరుగుతూ రంగులు మారే మెటల్ బ్లాక్స్</td>
+<td width="50%" valign="top"><img src="examples/metal-reveal.jpg" alt="మెటల్ బ్లాక్స్‌తో పెద్ద N అక్షరం" width="100%"><br><b><code>metal-reveal</code></b><br>ఒక్కో అక్షరం కంటి దగ్గరికి వచ్చి వెళ్తుంది</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="examples/contrast-glow.jpg" alt="రంగుల క్యూబ్స్ అక్షరాలు, లోపల తెల్ల వెలుగు" width="100%"><br><b><code>contrast-glow</code></b><br>రంగుల క్యూబ్స్, లోపల తెల్ల వెలుగు, మెరుపులు</td>
+<td width="50%" valign="top"><img src="examples/white-litho.jpg" alt="తెల్ల క్యూబ్స్ అక్షరాలు, లోపల రంగుల వెలుగు" width="100%"><br><b><code>white-litho</code></b><br>తెల్ల క్యూబ్స్, లోపల రంగుల వెలుగు</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="examples/litho-glow-2d.jpg" alt="నారింజ క్యూబ్స్‌లో వెలిగే NIHAN" width="100%"><br><b><code>litho-glow-2d</code></b><br>మిణుగురుల్లా వెలిగే క్యూబ్స్; ఫొటోలు, లోగోలకి కూడా</td>
+<td width="50%" valign="top"><img src="examples/without-background.jpg" alt="నాలుగు క్లిప్‌లు, సగం నలుపు మీద, సగం తెలుపు మీద" width="100%"><br><b>బ్యాక్‌గ్రౌండ్ లేదు:</b> అవే క్లిప్‌లు నలుపు మీద, తెలుపు మీద</td>
+</tr>
+</table>
 
 ## Christmas: Santa Claus, మీ పదాలతో
 

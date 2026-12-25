@@ -14,15 +14,24 @@ You give the words, the colours and the font. You get a clip with a transparent 
 
 Pictures from our own clips, one for each of the other seven styles. Words, colours and font are yours to choose.
 
-| ![HAPPY NEW YEAR 2027 in green and orange sequin cloth](examples/wave-fabric.jpg) | ![MERRY CHRISTMAS in coloured fur](examples/fur.jpg) |
-|---|---|
-| **`wave-fabric`**<br>cloth with thousands of shiny sequins, moved by the wind | **`fur`**<br>letters with real hair that bends in the wind |
-| ![Three words of gold, blue and orange metal blocks in a white studio](examples/metal-spin.jpg) | ![A big letter N of brushed metal blocks, some of them turned to red, green, blue and yellow](examples/metal-reveal.jpg) |
-| **`metal-spin`**<br>shiny metal blocks that turn and change colour | **`metal-reveal`**<br>brushed metal, each letter flies right up to the eye |
-| ![Blue, red, violet and green letters of small cubes with white light and lightning inside](examples/contrast-glow.jpg) | ![White letters of small cubes with blue, red, violet and warm light inside](examples/white-litho.jpg) |
-| **`contrast-glow`**<br>coloured cubes with white light and lightning inside | **`white-litho`**<br>white cubes with coloured light inside |
-| ![NIHAN in flat orange cubes that glow](examples/litho-glow-2d.jpg) | ![Four clips, each half on black and half on light grey, nothing behind the letters](examples/without-background.jpg) |
-| **`litho-glow-2d`**<br>flat cubes that glow like fireflies; pictures and logos too | **no background:** the same clips on dark and on light |
+<table>
+<tr>
+<td width="50%" valign="top"><img src="examples/wave-fabric.jpg" alt="HAPPY NEW YEAR 2027 in green and orange sequin cloth" width="100%"><br><b><code>wave-fabric</code></b><br>cloth with thousands of shiny sequins, moved by the wind</td>
+<td width="50%" valign="top"><img src="examples/fur.jpg" alt="MERRY CHRISTMAS in coloured fur" width="100%"><br><b><code>fur</code></b><br>letters with real hair that bends in the wind</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="examples/metal-spin.jpg" alt="Three words of gold, blue and orange metal blocks in a white studio" width="100%"><br><b><code>metal-spin</code></b><br>shiny metal blocks that turn and change colour</td>
+<td width="50%" valign="top"><img src="examples/metal-reveal.jpg" alt="A big letter N of brushed metal blocks, some of them turned to red, green, blue and yellow" width="100%"><br><b><code>metal-reveal</code></b><br>brushed metal, each letter flies right up to the eye</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="examples/contrast-glow.jpg" alt="Blue, red, violet and green letters of small cubes with white light and lightning inside" width="100%"><br><b><code>contrast-glow</code></b><br>coloured cubes with white light and lightning inside</td>
+<td width="50%" valign="top"><img src="examples/white-litho.jpg" alt="White letters of small cubes with blue, red, violet and warm light inside" width="100%"><br><b><code>white-litho</code></b><br>white cubes with coloured light inside</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="examples/litho-glow-2d.jpg" alt="NIHAN in flat orange cubes that glow" width="100%"><br><b><code>litho-glow-2d</code></b><br>flat cubes that glow like fireflies; pictures and logos too</td>
+<td width="50%" valign="top"><img src="examples/without-background.jpg" alt="Four clips, each half on black and half on light grey, nothing behind the letters" width="100%"><br><b>no background:</b> the same clips on dark and on light</td>
+</tr>
+</table>
 
 ## Christmas: Santa Claus with your own words
 
