@@ -6,9 +6,19 @@
 
 ![మంచు ఊరిలో Santa Claus, గిఫ్ట్‌లు, MERRY CHRISTMAS, HAPPY NEW YEAR 2027](examples/christmas-greeting.jpg)
 
+## ఏమేమి చేయవచ్చు
+
+ఇవన్నీ మా సొంత క్లిప్‌ల నుంచి తీసిన ఫొటోలు. పదాలు, రంగులు, ఫాంట్ మీ ఇష్టం.
+
 | ![మెరిసే బట్టలో HAPPY NEW YEAR 2027](examples/wave-fabric.jpg) | ![రంగురంగుల ఫర్‌లో MERRY CHRISTMAS](examples/fur.jpg) |
 |---|---|
-| `wave-fabric` | `fur` |
+| **`wave-fabric`**<br>వేల మెరుపు బిళ్ళల బట్ట, గాలికి కదులుతుంది | **`fur`**<br>గాలికి ఊగే నిజమైన వెంట్రుకల అక్షరాలు |
+| ![బంగారు, నీలం, నారింజ మెటల్ బ్లాక్స్‌తో మూడు పదాలు](examples/metal-spin.jpg) | ![మెటల్ బ్లాక్స్‌తో పెద్ద N అక్షరం](examples/metal-reveal.jpg) |
+| **`metal-spin`**<br>తిరుగుతూ రంగులు మారే మెటల్ బ్లాక్స్ | **`metal-reveal`**<br>ఒక్కో అక్షరం కంటి దగ్గరికి వచ్చి వెళ్తుంది |
+| ![రంగుల క్యూబ్స్ అక్షరాలు, లోపల తెల్ల వెలుగు](examples/contrast-glow.jpg) | ![తెల్ల క్యూబ్స్ అక్షరాలు, లోపల రంగుల వెలుగు](examples/white-litho.jpg) |
+| **`contrast-glow`**<br>రంగుల క్యూబ్స్, లోపల తెల్ల వెలుగు, మెరుపులు | **`white-litho`**<br>తెల్ల క్యూబ్స్, లోపల రంగుల వెలుగు |
+| ![నారింజ క్యూబ్స్‌లో వెలిగే NIHAN](examples/litho-glow-2d.jpg) | ![నాలుగు క్లిప్‌లు, సగం నలుపు మీద, సగం తెలుపు మీద](examples/without-background.jpg) |
+| **`litho-glow-2d`**<br>మిణుగురుల్లా వెలిగే క్యూబ్స్; ఫొటోలు, లోగోలకి కూడా | **బ్యాక్‌గ్రౌండ్ లేదు:** అవే క్లిప్‌లు నలుపు మీద, తెలుపు మీద |
 
 ## Christmas: Santa Claus, మీ పదాలతో
 

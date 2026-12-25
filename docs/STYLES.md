@@ -6,6 +6,8 @@ This page is written by `python docs/make_styles.py` from the `style.json` files
 
 Santa waves, a snowman, a lit tree, gifts and sweets really fall, the wish in glowing blocks, the New Year in metal blocks, fireworks, an own arrangement of Jingle Bells and a name line.
 
+![Christmas Greeting](../examples/christmas-greeting.jpg)
+
 - **Name in commands:** `christmas-greeting`
 - **Good for:** Christmas and New Year greetings of a shop, firm or family
 - **Letters:** English
@@ -29,6 +31,8 @@ python s2m.py make --style christmas-greeting --text "MERRY|CHRISTMAS" --colors 
 
 Letters built of small cubes in a deep colour with near-white light glowing inside: fireflies in the first row, lightning in the second, water ripples in the third. The colours are deepened by themselves until the light can be seen.
 
+![Contrast Glow](../examples/contrast-glow.jpg)
+
 - **Name in commands:** `contrast-glow`
 - **Good for:** titles over photos and films, topics in explainer videos
 - **Letters:** any
@@ -49,6 +53,8 @@ python s2m.py make --style contrast-glow --text "DESIGN|IDEAS" --colors "#1466ff
 ## Fur
 
 Thick letters covered with real hair. They pop up with a spring, the fur swings and settles and bends when the wind passes.
+
+![Fur](../examples/fur.jpg)
 
 - **Name in commands:** `fur`
 - **Good for:** children, toys, pets, festivals, playful words
@@ -73,6 +79,8 @@ python s2m.py make --style fur --text "SOFT|WORDS" --colors "#ff5a2e|#1d86e2" --
 
 Flat lithophane cubes that glow slowly like fireflies, each in its own time. Works for lettering and for any picture (--picture). The clip can be looped.
 
+![Cube Glow 2D](../examples/litho-glow-2d.jpg)
+
 - **Name in commands:** `litho-glow-2d`
 - **Good for:** logos, portraits, idols, long quiet backgrounds; computers without a graphics card
 - **Letters:** any
@@ -93,6 +101,8 @@ python s2m.py make --style litho-glow-2d --text "HELLO" --colors "#ffb03a" --out
 
 Brushed metal blocks with four side colours. The letters of the first word come one by one right up to the eye in slow motion and fly back with a turn; the second word comes as a whole, the third half way.
 
+![Metal Reveal](../examples/metal-reveal.jpg)
+
 - **Name in commands:** `metal-reveal`
 - **Good for:** a strong opening for a name of three words
 - **Letters:** English
@@ -112,6 +122,8 @@ python s2m.py make --style metal-reveal --text "MAKE|BOLD|TITLES" --colors "#e6e
 
 Letters of shiny metal blocks that turn in their own place and change between six colours, with star flashes. The first line comes letter by letter right up to the eye, the other lines as whole words; a last line of digits is a phone number that stands at the side.
 
+![Metal Spin](../examples/metal-spin.jpg)
+
 - **Name in commands:** `metal-spin`
 - **Good for:** brand intros, names with a phone number
 - **Letters:** any
@@ -130,6 +142,8 @@ python s2m.py make --style metal-spin --text "YOUR|BRAND" --colors "#ffbe2e|#4a4
 ## Wave Fabric
 
 Letters of black cloth covered with thousands of shiny sequins; layered wind waves run through them.
+
+![Wave Fabric](../examples/wave-fabric.jpg)
 
 - **Name in commands:** `wave-fabric`
 - **Good for:** festive titles, names, brand words, party and fashion reels
@@ -184,6 +198,8 @@ python s2m.py make --style wave-fabric --text "HAPPY|NEW YEAR" --colors "#0fd96c
 ## White Litho
 
 White cubes, like a lithophane lamp, with coloured light inside; the same movement as Contrast Glow.
+
+![White Litho](../examples/white-litho.jpg)
 
 - **Name in commands:** `white-litho`
 - **Good for:** calm, elegant titles, architecture and interiors

@@ -7,7 +7,8 @@ import s2m
 
 out = ["# All styles and their settings", "", "This page is written by `python docs/make_styles.py` from the `style.json` files. Do not change it by hand.", ""]
 for k, s in s2m.styles().items():
-    out += ["## " + s["name"], "", s["what"], "", "- **Name in commands:** `%s`" % k, "- **Good for:** " + s["good_for"], "- **Letters:** " + s["languages"], "- **Needs:** " + ", ".join(dict(blender="Blender", gpu="a graphics card (without one it is very slow)", browser="Chrome or Edge")[n] for n in s["needs"])]
+    pic = "examples/%s.jpg" % k
+    out += ["## " + s["name"], "", s["what"], ""] + (["![%s](../%s)" % (s["name"], pic), ""] if os.path.isfile(os.path.join(ROOT, pic)) else []) + ["- **Name in commands:** `%s`" % k, "- **Good for:** " + s["good_for"], "- **Letters:** " + s["languages"], "- **Needs:** " + ", ".join(dict(blender="Blender", gpu="a graphics card (without one it is very slow)", browser="Chrome or Edge")[n] for n in s["needs"])]
     if s.get("seconds_range"):
         out.append("- **Length:** %d to %d seconds" % tuple(s["seconds_range"]))
     if s.get("limits"):

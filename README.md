@@ -8,11 +8,21 @@ You give the words, the colours and the font. You get a clip with a transparent 
 
 ![Santa Claus, a snowman and falling gifts in a snowy village; MERRY CHRISTMAS, HAPPY NEW YEAR and 2027 in coloured blocks](examples/christmas-greeting.jpg)
 
-*`christmas-greeting` with `--background studio`. Below: two more of the eight styles.*
+*`christmas-greeting` with `--background studio`*
+
+## What you can make
+
+Pictures from our own clips, one for each of the other seven styles. Words, colours and font are yours to choose.
 
 | ![HAPPY NEW YEAR 2027 in green and orange sequin cloth](examples/wave-fabric.jpg) | ![MERRY CHRISTMAS in coloured fur](examples/fur.jpg) |
 |---|---|
-| `wave-fabric` | `fur`, from our own Christmas film |
+| **`wave-fabric`**<br>cloth with thousands of shiny sequins, moved by the wind | **`fur`**<br>letters with real hair that bends in the wind |
+| ![Three words of gold, blue and orange metal blocks in a white studio](examples/metal-spin.jpg) | ![A big letter N of brushed metal blocks, some of them turned to red, green, blue and yellow](examples/metal-reveal.jpg) |
+| **`metal-spin`**<br>shiny metal blocks that turn and change colour | **`metal-reveal`**<br>brushed metal, each letter flies right up to the eye |
+| ![Blue, red, violet and green letters of small cubes with white light and lightning inside](examples/contrast-glow.jpg) | ![White letters of small cubes with blue, red, violet and warm light inside](examples/white-litho.jpg) |
+| **`contrast-glow`**<br>coloured cubes with white light and lightning inside | **`white-litho`**<br>white cubes with coloured light inside |
+| ![NIHAN in flat orange cubes that glow](examples/litho-glow-2d.jpg) | ![Four clips, each half on black and half on light grey, nothing behind the letters](examples/without-background.jpg) |
+| **`litho-glow-2d`**<br>flat cubes that glow like fireflies; pictures and logos too | **no background:** the same clips on dark and on light |
 
 ## Christmas: Santa Claus with your own words
 
